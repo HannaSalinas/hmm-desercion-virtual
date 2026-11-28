@@ -1,7 +1,21 @@
 # Modelo oculto de Markov para el riesgo de deserción en educación virtual
 
-Actividad didáctica 2-M2 del curso de Simulación, IU Digital de Antioquia (PREICA2602B020045).
-Autora: Hanna Jineth Contreras Salinas. Docente: Julián Andrés Loaiza López.
+> **En resumen.** Un modelo oculto de Markov (HMM) que estima, semana a semana, si un estudiante
+> virtual está comprometido, en riesgo o desconectado, a partir de lo único que ve la plataforma:
+> su nivel de actividad. Con él simulo cohortes de 16 semanas, comparo tres escenarios con 200
+> réplicas cada uno e implemento Forward, Viterbi y Baum-Welch desde cero.
+>
+> - **Resultado principal:** en el escenario con intervención, la deserción simulada baja de
+>   0.289 a 0.207 (28 % relativo); la deserción simulada del escenario base coincide con la
+>   teórica (0.2889 frente a 0.2892).
+> - **Stack:** Python 3.12, NumPy, SciPy, pandas, Matplotlib y hmmlearn (solo en una prueba que compara mi Baum-Welch);
+>   51 pruebas con pytest y Pylint 10/10.
+> - **Reproducible:** semillas fijas y versiones exactas; `python -m hmm_desercion` regenera todos
+>   los CSV, figuras y el reporte.
+
+Proyecto académico individual: actividad didáctica 2-M2 del curso de Simulación, Institución
+Universitaria Digital de Antioquia (IU Digital), PREICA2602B020045.
+Autora: Hanna Salinas. Docente: Julián Andrés Loaiza López.
 
 Este repositorio contiene la implementación, las pruebas y los resultados de un modelo oculto de
 Markov (HMM) que representa el compromiso semanal de un estudiante virtual a partir de su
@@ -327,3 +341,7 @@ La lista completa (22 referencias) está en el artículo que acompaña la entreg
 ## Video
 
 [Ver el video del proyecto](https://drive.google.com/file/d/18PjQV-LVjBn8eM2yQLUSN8CjXhXQJJvS/view?usp=sharing)
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Hanna Salinas.
